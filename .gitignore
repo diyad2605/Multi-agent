@@ -1,0 +1,15 @@
+# secrets — never commit API keys
+.env
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# crewai local state
+.crewai/
+*.db
+
+# logs
+*.log
